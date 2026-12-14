@@ -1,0 +1,306 @@
+vendor,entries,entries_since_bod_26_04,three_day_entries,median_deadline_days_ours,shortest_deadline_days_ours,known_ransomware_campaign_use
+Microsoft,395,18,14,21,1,118
+Cisco,105,14,17,21,1,7
+Apple,96,3,1,21,3,0
+Adobe,83,4,3,21,3,11
+Google,77,5,1,21,3,0
+Oracle,46,3,4,21,3,13
+Apache,43,4,4,21,3,8
+Ivanti,38,4,6,21,2,12
+Fortinet,33,7,9,21,3,14
+Linux,33,7,8,21,3,2
+Citrix,27,5,6,21,1,7
+D-Link,26,0,0,21,14,2
+VMware,26,0,0,21,14,9
+SonicWall,20,5,4,14,3,13
+Synacor,19,1,2,21,3,6
+Android,17,0,1,21,3,0
+Palo Alto Networks,17,2,3,21,3,6
+SAP,15,1,1,21,3,3
+Samsung,15,0,0,21,14,0
+Atlassian,14,1,1,21,3,8
+Mozilla,13,0,0,21,14,1
+Zyxel,13,1,1,21,3,2
+Mitel,12,5,4,21,3,5
+Qualcomm,12,0,0,21,14,0
+Trend Micro,12,0,0,21,14,0
+QNAP,11,0,0,21,14,9
+Roundcube,11,0,0,21,21,0
+SolarWinds,11,0,3,14,3,2
+F5,10,3,3,14,3,4
+Arm,9,0,0,21,14,0
+IBM,9,2,2,181,3,2
+Progress,9,1,1,21,3,4
+Red Hat,9,2,0,21,14,4
+Zoho,9,0,0,21,14,2
+Juniper,8,0,0,4,4,0
+NETGEAR,8,0,0,21,14,0
+Broadcom,7,3,2,21,3,1
+Drupal,7,2,2,21,3,2
+Sophos,7,0,0,21,21,2
+WordPress,7,4,3,14,3,0
+Check Point,6,4,5,3,3,2
+GitLab,6,2,2,18,3,1
+Jenkins,6,0,0,21,21,1
+N-able,6,4,4,3,3,0
+TP-Link,6,0,0,21,21,0
+DrayTek,5,0,0,21,21,0
+Exim,5,0,0,21,14,1
+GNU,5,0,0,21,21,0
+JetBrains,5,2,2,14,3,4
+Langflow,5,2,2,14,3,1
+MikroTik,5,3,3,3,3,0
+OSGeo,5,2,2,21,3,0
+PaperCut,5,2,0,14,14,2
+Plex,5,4,2,14,3,0
+RARLAB,5,0,0,21,21,4
+Accellion,4,0,0,14,14,4
+Arista,4,3,3,3,3,0
+BerriAI,4,2,1,14,3,0
+BeyondTrust,4,1,2,6,3,1
+ConnectWise,4,1,1,10,3,2
+Craft CMS,4,0,0,21,14,0
+Fortra,4,0,0,21,21,2
+GIGABYTE,4,0,0,21,21,4
+Gladinet,4,0,0,21,21,0
+JFrog,4,4,1,14,3,0
+Kentico,4,0,0,21,14,0
+Meta Platforms,4,1,0,21,14,0
+Nagios,4,0,0,14,14,0
+Sangoma,4,1,1,21,3,0
+SimpleHelp,4,1,1,14,3,3
+Sitecore,4,0,0,21,21,1
+Ubiquiti,4,3,3,3,3,0
+Veeam,4,0,0,21,21,4
+WatchGuard,4,0,0,21,7,1
+ASUS,3,0,0,21,21,0
+Acronis,3,2,1,14,3,0
+Barracuda Networks,3,2,2,3,3,0
+CrushFTP,3,0,0,21,7,1
+Danfoss,3,3,2,3,3,0
+Dassault Systèmes,3,0,0,21,21,0
+DotNetNuke (DNN),3,0,0,181,181,1
+Elastic,3,0,0,21,21,0
+ImageMagick,3,0,0,181,21,0
+Kaseya,3,0,0,21,14,3
+Laravel,3,0,0,21,14,1
+PHP,3,0,0,21,21,1
+PHP Group,3,2,2,3,3,1
+Qlik,3,0,0,21,21,3
+Rails,3,0,0,21,21,0
+Realtek,3,0,0,14,14,0
+Rejetto,3,1,1,21,3,1
+SaltStack,3,0,0,181,181,0
+SmarterTools,3,0,0,21,21,3
+SysAid,3,0,0,21,21,1
+TeleMessage,3,0,0,21,21,0
+Tenda,3,0,0,181,14,0
+TrueConf,3,2,1,14,3,0
+VMware Tanzu,3,0,0,21,21,1
+Veritas,3,0,0,21,21,3
+Advantive,2,0,0,21,21,0
+Ahsay,2,2,2,3,3,0
+Array Networks,2,0,0,21,21,1
+Aviatrix,2,0,0,18,14,0
+CWP,2,0,0,21,21,0
+Cleo,2,0,0,21,21,2
+Commvault,2,0,0,21,21,0
+CyberPersons,2,0,0,21,21,2
+Dahua,2,0,0,21,21,0
+Dasan,2,0,0,21,21,1
+Dell,2,0,1,12,3,0
+EyesOfNetwork,2,0,0,181,181,0
+GeoVision,2,0,0,21,21,0
+Grafana Labs,2,0,0,21,21,0
+Hewlett Packard (HP),2,0,0,21,21,0
+Hewlett Packard Enterprise (HPE),2,1,1,12,3,0
+Hikvision,2,0,0,18,14,0
+Hitachi Vantara,2,0,0,21,21,0
+IETF,2,0,0,21,21,0
+Intel,2,0,0,101,21,1
+LiteSpeed,2,1,2,3,3,0
+Metabase,2,1,1,12,3,1
+Micro Focus,2,0,0,14,14,0
+MinIO,2,0,0,21,21,0
+MongoDB,2,0,0,102,21,0
+NUUO,2,0,0,21,21,0
+OpenBSD,2,1,1,12,3,0
+OpenPLC,2,0,0,21,21,0
+PEAR,2,0,0,21,21,0
+PTZOptics,2,0,0,21,21,0
+Paessler,2,0,0,21,21,0
+Ping Identity,2,2,2,3,3,0
+Quest,2,0,0,18,14,1
+Reolink,2,0,0,21,21,0
+ServiceNow,2,0,0,21,21,0
+Siemens,2,1,0,18,14,0
+Sonatype,2,0,0,182,181,0
+Sudo,2,0,0,21,21,0
+TIBCO,2,0,0,21,21,0
+Telerik,2,0,0,21,21,1
+ThinkPHP,2,0,0,181,181,0
+Unraid,2,0,0,181,181,0
+Versa,2,0,0,21,21,0
+Vite,2,1,1,12,3,0
+WSO2,2,1,1,12,3,1
+Wing FTP Server,2,0,0,18,14,0
+Zabbix,2,0,0,14,14,0
+Zammad GmbH,2,2,2,3,3,0
+ownCloud,2,1,1,12,3,0
+vBulletin,2,0,0,181,181,0
+7-Zip,1,0,0,21,21,0
+AMI,1,0,0,21,21,0
+Acclaim Systems,1,0,0,21,21,0
+Adminer,1,0,0,21,21,0
+Ajax.NET Professional,1,1,0,14,14,0
+Alcatel,1,0,0,21,21,0
+Amcrest,1,0,0,181,181,0
+Aquasecurity,1,0,0,14,14,0
+Arcadyan,1,0,0,14,14,0
+Arcserve,1,0,0,21,21,0
+Artifex,1,0,0,21,21,0
+Audinate,1,0,0,21,21,0
+BQE,1,0,0,14,14,1
+Balbooa,1,1,1,3,3,0
+Cacti,1,0,0,21,21,0
+ChakraCore,1,0,0,14,14,0
+Checkbox,1,0,0,21,21,0
+Code Aurora,1,0,0,21,21,0
+Collabora,1,1,1,3,3,0
+Crestron,1,0,0,21,21,0
+D-Link and TRENDnet,1,0,0,21,21,0
+DD-WRT,1,1,1,3,3,0
+Daemon,1,0,1,3,3,0
+Delta Electronics,1,0,0,21,21,0
+Digiever,1,0,0,21,21,0
+Docker,1,0,0,181,181,0
+EG Secure Solutions,1,1,1,3,3,0
+Edimax,1,0,0,21,21,0
+Embedthis,1,0,0,182,182,0
+Erlang,1,0,0,21,21,0
+FXC,1,0,0,21,21,0
+FatPipe,1,0,0,14,14,0
+ForgeRock,1,0,0,14,14,1
+FreeType,1,0,0,21,21,0
+Fuel CMS,1,0,0,182,182,0
+GPUStack,1,1,1,3,3,0
+Git,1,0,0,21,21,0
+Gitea,1,1,1,3,3,0
+Gogs,1,0,0,21,21,0
+Grandstream,1,0,0,181,181,0
+IGEL,1,0,0,21,21,0
+ISC,1,1,1,3,3,0
+Idunno,1,1,1,3,3,0
+Ignite Realtime,1,0,0,21,21,0
+InduSoft,1,0,0,21,21,0
+JQuery,1,0,0,21,21,0
+JoomShaper,1,1,1,3,3,0
+Joomla!,1,0,0,21,21,0
+Joomlack,1,1,1,3,3,0
+Justice AV Solutions,1,0,0,21,21,0
+KNX Association,1,1,0,14,14,0
+Kestra,1,1,1,3,3,0
+Kingsoft,1,0,0,21,21,0
+Kludex,1,1,0,14,14,0
+LG,1,0,0,21,21,0
+Lantronix,1,1,1,3,3,0
+Libraesva,1,0,0,21,21,0
+Liferay,1,0,0,181,181,0
+Looking Glass,1,0,0,21,21,0
+MDaemon,1,0,0,21,21,0
+MLflow,1,1,0,14,14,0
+Marimo,1,0,0,14,14,0
+McAfee,1,0,0,14,14,0
+MediaTek,1,0,0,181,181,0
+Meta,1,0,0,7,7,1
+Mirasvit,1,0,1,3,3,0
+Motex,1,0,0,21,21,0
+NAKIVO,1,0,0,21,21,0
+Netis,1,0,0,181,181,0
+Netwrix,1,0,0,21,21,1
+NextGen Healthcare,1,0,0,21,21,1
+Nice,1,0,0,21,21,0
+North Grid,1,0,0,21,21,0
+Nostromo,1,0,0,21,21,0
+Notepad++,1,0,0,21,21,0
+Novi Survey,1,0,0,21,21,0
+Npm package,1,0,0,14,14,0
+Nx,1,0,0,14,14,1
+ONLYOFFICE,1,1,1,3,3,0
+October CMS,1,0,0,14,14,0
+Omnissa,1,0,0,14,14,0
+OpenSSL,1,0,0,21,21,0
+Openwave Messaging Limited,1,1,0,14,14,0
+Optimizely,1,1,1,3,3,0
+PHPUnit,1,0,0,181,181,0
+PTC,1,1,1,3,3,1
+Perforce,1,1,0,14,14,0
+Perl,1,0,0,14,14,0
+Pi-hole,1,0,0,182,182,0
+PlaySMS,1,0,0,181,181,0
+Prettier,1,0,0,21,21,0
+Primetek,1,0,0,181,181,0
+ProFTPD,1,1,1,3,3,0
+Project MONAI,1,1,1,3,3,0
+ProjectSend,1,0,0,21,21,0
+Pulse Secure,1,0,0,184,184,0
+QNAP Systems,1,0,0,21,21,0
+Qualitia,1,0,0,21,21,0
+Ray-Project,1,1,1,3,3,0
+React Native Community,1,0,0,21,21,0
+Redis,1,0,0,21,21,0
+Rockwell,1,0,0,21,21,0
+Ruckus Wireless,1,0,0,21,21,0
+SIMalliance,1,0,0,181,181,0
+SKYSEA,1,0,0,21,21,0
+Samba,1,0,0,21,21,1
+Schneider Electric,1,0,0,21,21,0
+ScienceLogic,1,0,0,21,21,0
+Sierra Wireless,1,0,0,21,21,0
+SignalWire,1,1,1,3,3,0
+Smartbedded,1,0,0,21,21,0
+SolarView,1,0,0,21,21,0
+Soliton Systems K.K,1,0,0,21,21,0
+Splunk,1,1,1,3,3,0
+Spreadsheet::ParseExcel,1,0,0,21,21,0
+Srimax,1,0,0,21,21,0
+Strapi,1,1,1,3,3,0
+SugarCRM,1,0,0,21,21,0
+Sumavision,1,0,0,181,181,0
+Sunhillo,1,0,0,21,21,0
+Symantec,1,0,0,181,181,0
+Synology,1,1,1,3,3,1
+TVT,1,0,0,181,181,0
+TYPO3,1,1,0,14,14,0
+TanStack,1,0,0,14,14,1
+TeamT5,1,0,0,21,21,0
+TeamViewer,1,0,0,181,181,0
+Teclib,1,0,0,21,21,0
+TerraMaster,1,0,0,21,21,1
+Treck TCP/IP stack,1,0,0,14,14,0
+Trihedral,1,0,0,21,21,0
+Trimble,1,0,0,21,21,0
+Twilio,1,0,0,21,21,0
+Unitronics,1,0,0,7,7,0
+UnrealIRCd,1,1,1,3,3,0
+Vanderbilt University,1,1,1,3,3,0
+Vates,1,1,1,3,3,0
+Wazuh,1,0,0,21,21,0
+WebKitGTK,1,0,0,21,21,0
+WebPros,1,0,1,3,3,1
+WebRTC,1,0,0,21,21,1
+Webmin,1,0,0,21,21,1
+Widget Factory,1,1,1,3,3,0
+XStream,1,0,0,21,21,0
+XWiki,1,0,0,21,21,0
+Yealink,1,0,0,14,14,0
+Yiiframework,1,0,0,21,21,0
+ZK Framework,1,0,0,21,21,1
+ZKTeco,1,0,0,21,21,0
+dotCMS,1,0,0,21,21,1
+iCagenda,1,1,1,3,3,0
+n8n,1,0,0,14,14,0
+phpMyAdmin,1,0,0,21,21,0
+rConfig,1,0,0,181,181,0
+reviewdog,1,0,0,21,21,0
+tj-actions,1,0,0,21,21,0
